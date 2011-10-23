@@ -5,7 +5,7 @@
 ### Hello world ###
 Let's start from a simple code sample to explain the basic djeo concepts
 
-Place a file with the code sample in a directory next to dojo, dijit, dojox, djeo directories. Let's give the name "tutorial" to that directory.
+Place a file with the code sample in a directory next to dojo, dijit, dojox, djeo directories. Let's give the name "djeo-tutorial" to that directory. Let's give the name helloworld.html to the file.
 	
 	<html>
 	<head>
@@ -63,12 +63,12 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 			}
 		},
 		{
-			name: "Dojo Toolkit",
+			name: "A ship from http://commons.wikimedia.org",
 			type: "Point",
 			coords: [-30, 30],
 			style: {
-				size: [123,56],
-				img: "http://dojotoolkit.org/images/logo.png"
+				size: [97, 120],
+				img: "http://vvoovv.github.com/ship.png"
 			}
 		}
 	];
@@ -94,4 +94,6 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 	</body>
 	</html>
 
-Try to change the value of djeoEngine parameter.
+We assume that you placed the directories dojo, dijit, dojox, djeo and djeo-tutorial somewhere inside your test webserver file tree. Now open our file helloworld.html in a web browser. You should see something like this:
+
+![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_djeo.png)
