@@ -63,7 +63,7 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 			}
 		},
 		{
-			name: "A ship from http://commons.wikimedia.org",
+			name: "Hello world!",
 			type: "Point",
 			coords: [-30, 30],
 			style: {
@@ -104,5 +104,5 @@ You probably expected to see a road map or satellite imagery under those map obj
 
 And change the value of djeoEngine parameter to 'gmaps' in the line
 
-	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'djeo', paths:{djeo:'../djeo'}"></script>
+	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'gmaps', paths:{djeo:'../djeo'}"></script>
 Now reload the file helloworld.html in the browser to see something similar to the screenshot:
