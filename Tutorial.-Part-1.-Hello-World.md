@@ -106,3 +106,5 @@ And change the value of djeoEngine parameter to 'gmaps' in the line
 
 	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'gmaps', paths:{djeo:'../djeo'}"></script>
 Now reload the file helloworld.html in the browser to see something similar to the screenshot:
+
+![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_gmaps.png)
