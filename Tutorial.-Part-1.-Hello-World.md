@@ -67,7 +67,7 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 			type: "Point",
 			coords: [-30, 30],
 			style: {
-				size: [97, 120],
+				size: [49, 60],
 				img: "http://vvoovv.github.com/ship.png"
 			}
 		}
@@ -97,3 +97,12 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 We assume that you placed the directories dojo, dijit, dojox, djeo and djeo-tutorial somewhere inside your test webserver file tree. Now open our file helloworld.html in a web browser. You should see something like this:
 
 ![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_djeo.png)
+
+You probably expected to see a road map or satellite imagery under those map objects. Bitmap tiles for dejo native engine are under development right now. However bitmap tiles are naturally supported by Google Maps API. It is also the right moment to demonstrate the key feature of djeo library - the same application code works for different mapping engines. Let's start from Google Maps API. Uncomment the line
+
+	<script src="http://maps.googleapis.com/maps/api/js?sensor=false"></script>
+
+And change the value of djeoEngine parameter to 'gmaps' in the line
+
+<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'djeo', paths:{djeo:'../djeo'}"></script>
+Now reload the file helloworld.html in the browser to see something similar to the screenshot:
