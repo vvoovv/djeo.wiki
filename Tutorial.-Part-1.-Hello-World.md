@@ -98,13 +98,22 @@ We assume that you placed the directories dojo, dijit, dojox, djeo and djeo-tuto
 
 ![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_djeo.png)
 
+Hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see highlighting effect and a tooltip.
+
 You probably expected to see a road map or satellite imagery under those map objects. Bitmap tiles for dejo native engine are under development right now. However bitmap tiles are naturally supported by Google Maps API. It is also the right moment to demonstrate the key feature of djeo library - the same application code works for different mapping engines. Let's start from Google Maps API. Uncomment the line
 
 	<script src="http://maps.googleapis.com/maps/api/js?sensor=false"></script>
-
 And change the value of djeoEngine parameter to 'gmaps' in the line
 
 	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'gmaps', paths:{djeo:'../djeo'}"></script>
 Now reload the file helloworld.html in the browser to see something similar to the screenshot:
 
 ![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_gmaps.png)
+Again, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the djeo native engine. However the tooltip does not appear when you hover the mouse over the map objects. Google Maps API does not support tooltip "natively". That is why you do not see the tooltip.
+
+Now let's see how our "Hello World" application works under Google Javascript Earth API. Uncomment the line
+
+	<script src="https://www.google.com/jsapi?key=ABQIAAAA-DMAtggvLwlIYlUJiASaAxRQnCpeV9jusWIeBw0POFqU6SItGxRWZhddpS8pIkVUd2fDQhzwPUWmMA"></script>
+And change the value of djeoEngine parameter to 'ge' in the line
+
+	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'ge', paths:{djeo:'../djeo'}"></script>
