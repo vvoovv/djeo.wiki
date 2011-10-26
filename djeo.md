@@ -1,1 +1,0 @@
-We recommend to start from the [djeo tutorial](Tutorial)
