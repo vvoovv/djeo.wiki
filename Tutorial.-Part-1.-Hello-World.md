@@ -33,7 +33,7 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'djeo', paths:{djeo:'../djeo'}"></script>
 	
 	<script>
-	// always include the the next line if you plan to use Google Earth browser plugin
+	// always include the next line if you plan to use Google Earth browser plugin
 	if (dojo.config.djeoEngine=="ge") dojo.require("djeo.ge.Engine");
 	
 	dojo.require("djeo.Map");
@@ -112,7 +112,7 @@ Now reload the file helloworld.html in the browser and see something similar to 
 
 Again, test map navigation with dragging and zooming, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the djeo native engine. However the tooltip does not appear when you hover the mouse over the map features. Google Maps API does not support tooltip "natively". That is why you do not see the tooltip.
 
-Now let's see how our "Hello World" application works under Google Javascript Earth API. Uncomment the line
+Now let's see how our "Hello World" application works under Google Earth Javascript Earth API. You need to install Google Earth desktop program to enjoy Google Earth in your browser. Uncomment the line
 
 	<script src="https://www.google.com/jsapi?key=ABQIAAAA-DMAtggvLwlIYlUJiASaAxRQnCpeV9jusWIeBw0POFqU6SItGxRWZhddpS8pIkVUd2fDQhzwPUWmMA"></script>
 And change the value of djeoEngine parameter to 'ge' in the line
@@ -138,4 +138,11 @@ Next, we load javascript for external mapping APIs. Uncomment those _<script>_ t
 Now consider the line
 
 	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'djeo', paths:{djeo:'../djeo'}"></script>
-We load the file _"../dojo/dojo.js"_ that comprises [Dojo Toolkit](http://dojotoolkit.org/) basic javascript code. Then we specify which mapping engine we are going to use in the application by setting the value for _djeoEngine_ attribute; at the moment the possible values for it are: 'djeo' for djeo native engine, 'gmaps' for Google Maps API, 'ge' for Google Earth Javascript API, 'ymaps' for Yandex Maps API. In the _paths_ we define where _djeo_ directory is located with respect to the _"../dojo/dojo.js"_ file.
+We load the file _../dojo/dojo.js_ that comprises [Dojo Toolkit](http://dojotoolkit.org/) basic javascript code. If the path to your application is changed, you need to update the path to _dojo/dojo.js_ accordingly. Then we specify which mapping engine we are going to use in the application by setting the value for _djeoEngine_ attribute. At the moment the possible values for it are: _'djeo'_ for djeo native engine, _'gmaps'_ for Google Maps API, _'ge'_ for Google Earth Javascript API, _'ymaps'_ for Yandex Maps API. Finally, in the _paths_ we define where _djeo_ directory is located with respect to the _dojo/dojo.js_ file. You do not need to change this parameter.
+
+Now we are ready to dive into our actual application code.
+
+The line
+
+	if (dojo.config.djeoEngine=="ge") dojo.require("djeo.ge.Engine");
+is important if you plane to base your application on Google Earth Javascript API. If _djeoEngine_ attribute was set above to _'ge'_ then related javascript code defined in the module _djeo.ge.Engine_ is loaded. This code performs some initialization required for correct work of Google Earth browser plugin. More about modules and _dojo.require_ later. 
