@@ -109,6 +109,7 @@ And change the value of djeoEngine parameter to 'gmaps' in the line
 Now reload the file helloworld.html in the browser and see something similar to the screenshot:
 
 ![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_gmaps.png)
+
 Again, test map navigation with dragging and zooming, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the djeo native engine. However the tooltip does not appear when you hover the mouse over the map features. Google Maps API does not support tooltip "natively". That is why you do not see the tooltip.
 
 Now let's see how our "Hello World" application works under Google Javascript Earth API. Uncomment the line
@@ -120,8 +121,21 @@ And change the value of djeoEngine parameter to 'ge' in the line
 If you run your test webserver under localhost, you do not need to apply for a key. Otherwise (also for your production server) you should obtain a key at http://code.google.com/apis/maps/signup.html and replace the key after _https://www.google.com/jsapi?key=_. Yes, you do not need a key for Google Maps API, but you do need a key for Google Earth Javascript API. Reload the file helloworld.html in the browser and see Earth with our map features like in the screenshot:
 
 ![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_ge.png)
+
 Test that navigation and highlighting effect works the same way as for the native djeo engine and Google Maps API.
 
 If you can read Russian try that you get similar result with Yandex Maps API (_djeoEngine:'ymaps'_).
 
-We have just seen that the same application code runs under both djeo native engine and Google Maps API, Google Earth API, Yandex Maps API. Now is the time to study our application code itself.
+We have just seen that the same application code runs under both djeo native engine and Google Maps API, Google Earth API, Yandex Maps API. Now is the time to study our application code itself. It is worth mentioning that djeo library is based on [Dojo Toolkit](http://dojotoolkit.org/). So you will often encounter the words _dojo_ and _dijit_ in function calls or file names. Dijit means "dojo widget"; it refers to GUI part of the  So you will often encounter the words _dojo_ and _dijit_ in function calls or file names. Dijit means "dojo widget"; it refers to GUI part of the [Dojo Toolkit](http://dojotoolkit.org/).
+
+In the line
+
+	<link rel="stylesheet" href="../dijit/themes/claro/claro.css"/>
+we load css styles used by the tooltip appeared with djeo native engine and other dojo GUI components. Dijit contains a number of css themes that define consistent "look and feel" for different GUI components. _claro_ is the name of the most popular dijit theme.
+
+Next, we load javascript for external mapping APIs. Uncomment those _<script>_ tags if you plan to build your application atop the related mapping API.
+
+Now consider the line
+
+<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'djeo', paths:{djeo:'../djeo'}"></script>
+We load the file _"../dojo/dojo.js"_ that comprises [Dojo Toolkit](http://dojotoolkit.org/) basic javascript code. Then we specify which which mapping engine we are going to use in the application by setting the value for _djeoEngine_ attribute; at the moment the possible values for it are: 'djeo' for djeo native engine, 'gmaps' for Google Maps API, 'ge' for Google Earth Javascript API, 'ymaps' for Yandex Maps API. In the _paths_ we specify define where _djeo_ directory is located with respect to _"../dojo/dojo.js"_ file.
