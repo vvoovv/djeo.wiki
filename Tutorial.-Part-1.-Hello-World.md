@@ -145,4 +145,16 @@ Now we are ready to dive into our actual application code.
 The line
 
 	if (dojo.config.djeoEngine=="ge") dojo.require("djeo.ge.Engine");
-is important if you plane to base your application on Google Earth Javascript API. If _djeoEngine_ attribute was set above to _'ge'_ then related javascript code defined in the module _djeo.ge.Engine_ is loaded. This code performs some initialization required for correct work of Google Earth browser plugin. More about modules and _dojo.require_ later. 
+is important if you plane to base your application on Google Earth Javascript API. If _djeoEngine_ attribute was set above to _'ge'_ then related javascript code defined in the module _djeo.ge.Engine_ is loaded. This code performs some initialization required for correct work of Google Earth browser plugin. More about modules and _dojo.require_ in a moment.
+
+Next we have:
+
+	dojo.require("djeo.Map");
+	dojo.require("djeo.control.Navigation");
+	dojo.require("djeo.control.Highlight");
+	dojo.require("djeo.control.Tooltip");
+
+ If your application code gets large it makes sense to split the code into a number of files (or modules). Each module is responsible for some functionality and can be reused in other applications. The function _dojo.require_ enables you to request a specific module that is actually needed in your application. If do not request the module via _dojo.require_ call its code is not loaded. This is important to remember when you develop applications with djeo library. You always have to request _djeo.Map_ module via the call:
+
+	dojo.require("djeo.Map");
+It is easy to guess that module _djeo.control.Navigation_ is responsible for map navigation, _djeo.control.Highlight_ is responsible for highlighting effect when you hover the mouse over a map feature, _djeo.control.Tooltip_ is for the tooltip that displays a hint about the map feature.
