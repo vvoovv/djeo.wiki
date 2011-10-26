@@ -74,7 +74,7 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 	];
 	
 	dojo.ready(function(){
-		map = new djeo.Map("map", {
+		var map = new djeo.Map("map", {
 			features: features
 		});
 		map.ready(function(){
