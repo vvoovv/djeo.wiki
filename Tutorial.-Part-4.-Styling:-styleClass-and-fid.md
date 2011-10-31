@@ -2,9 +2,9 @@ Our tutorial is based on the code samples located in the github repo [djeo-tutor
 
 This part of the tutorial will be expanded within a couple of weeks.
 
-[styleClass.html](https://github.com/vvoovv/djeo-tutorial/blob/master/styleClass.html)
+[styleclass.html](https://github.com/vvoovv/djeo-tutorial/blob/master/styleclass.html)
 
-[styleClass2.html](https://github.com/vvoovv/djeo-tutorial/blob/master/styleClass2.html)
+[styleclass2.html](https://github.com/vvoovv/djeo-tutorial/blob/master/styleclass2.html)
 
 [fid.html](https://github.com/vvoovv/djeo-tutorial/blob/master/fid.html)
 
