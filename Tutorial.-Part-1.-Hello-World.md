@@ -32,10 +32,7 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 	-->
 	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'djeo', paths:{djeo:'../djeo'}"></script>
 	
-	<script>
-	// always include the next line if you plan to use Google Earth browser plugin
-	if (dojo.config.djeoEngine=="ge") dojo.require("djeo.ge.Engine");
-	
+	<script>	
 	dojo.require("djeo.Map");
 	dojo.require("djeo.control.Navigation");
 	dojo.require("djeo.control.Highlight");
@@ -141,13 +138,6 @@ Now consider the line
 We load the file _../dojo/dojo.js_ that comprises [Dojo Toolkit](http://dojotoolkit.org/) basic javascript code. If the path to your application is changed, you need to update the path to _dojo/dojo.js_ accordingly. Then we specify which mapping engine we are going to use in the application by setting the value for _djeoEngine_ attribute. At the moment the possible values for it are: _'djeo'_ for djeo native engine, _'gmaps'_ for Google Maps API, _'ge'_ for Google Earth Javascript API, _'ymaps'_ for Yandex Maps API. Finally, in the _paths_ we define where _djeo_ directory is located with respect to the _dojo/dojo.js_ file. You do not need to change this parameter.
 
 Now we are ready to dive into our actual application code.
-
-The line
-
-	if (dojo.config.djeoEngine=="ge") dojo.require("djeo.ge.Engine");
-is important if you plane to base your application on Google Earth Javascript API. If _djeoEngine_ attribute was set above to _'ge'_ then related javascript code defined in the module _djeo.ge.Engine_ is loaded. This code performs some initialization required for correct work of Google Earth browser plugin. More about modules and _dojo.require_ in a moment.
-
-Next we have:
 
 	dojo.require("djeo.Map");
 	dojo.require("djeo.control.Navigation");
