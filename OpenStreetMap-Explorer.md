@@ -1,0 +1,1 @@
+OpenStreetMap Explorer is a demo application featuring djeo's OpenStreetMap file parser and CheckBox Tree to represent map features hierarchically. 
