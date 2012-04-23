@@ -36,7 +36,7 @@ It is possible to use other OpenStreetMap files with the local version. Download
 
 #### locale
 Labels for folders in the CheckBox tree can be displayed in one of the following languages: English, Russian, German. The application detects automatically the locale in your browser and uses appropriate labels for the tree. English labels are used by default. Map features in an OpenStreetMap file may have names in the arbitrary number of languages. If the name exists for the browser's locale, it is used as a tree label.
-Use _local_ option to set a specific locale, e.g.
+Use _locale_ option to set a specific locale, e.g.
 * `locale=en`
 * `locale=de`
 * `locale=ru`
