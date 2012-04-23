@@ -1,4 +1,4 @@
-OpenStreetMap Explorer is a demo application featuring djeo's OpenStreetMap file parser and CheckBox Tree to represent map features hierarchically. Double click on any tree element zooms a map on the corresponding map feature.
+OpenStreetMap Explorer is a demo application featuring djeo's OpenStreetMap file parser and [CheckBox Tree](https://github.com/pjekel/cbtree) to represent map features hierarchically. Double click on any tree element zooms a map on the corresponding map feature.
 
 By default the OpenStreetMap file with the center of Berlin is loaded. Please note that its size is 12 Mb.
 
