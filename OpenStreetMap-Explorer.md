@@ -6,12 +6,12 @@ You might consider to try a local version of the demo. It is available for downl
 
 The demo can be viewed under the following links:
 * [djeo engine](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=djeo)
-* [Google Maps API](http://vvoovv.github.com/colorbrewer/osm-explorer/osm-explorer/osm-explorer.html?djeoEngine=gmaps)
+* [Google Maps API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=gmaps)
 * [Google Earth Javascript API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ge)
 * [Yandex Maps API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ymaps)
 
 ### URL Options
-Place url options after "?" symbol at the end of the URL like:
+Place url options after the _?_ symbol at the end of the URL like:
 
 	?key=value 
 if you specify only one option or
