@@ -41,6 +41,18 @@ Use _locale_ option to set a specific locale, e.g.
 * `locale=de`
 * `locale=ru`
 
+### Customizing Look and Feel
+
+#### Map Styling
+
+Style for the application is defined in the file [style.js](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/style.js). The file is referenced in the HTML file [osm-explorer.html](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/osm-explorer.html) in a call to the _require_ function. The file is the second one in the array after _"djeo/parser/osm"_. If you want to change map style, we recommend you to start from _style.js_, copy it to a different file and change the reference in the _require_ call accordingly.
+
+Let's examine the file _style.js_. You can see _return_ javascript expression with an array of style blocks. This array is supplied to a Map object during its creation under _style_ attribute. During style calculation interation through the array is performed for each map object starting from the array element with index _0_. Each subsequent style block can overide and extend the styling attributes from the previous style block. A styling block is considered only if its _filter_ attribute is evaluated to _true_ for a map object under the question. If a styling block doesn't have the _filter_ attribute, it takes part in the style calculation.
+
+The content of the _filter_ attribute is self explaining. It is just a logical expression.
+
+The meaning of styling attributes (_filter_, _stroke_, _strokeWidth_, etc) is also self explaning. Attribute _size_ defines width and height of an image. In our example all images will have the size 24x24 pixels since the _size_ attribute is defined in the first style block and is not overriden in the subsequent style blocks.
+
 
 ### Licenses
 * Javascript code: The "New" BSD License or The Academic Free License, v. 2.1
