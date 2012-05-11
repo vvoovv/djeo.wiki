@@ -1,4 +1,4 @@
-Important: You should install Google Earth to experience Google Earth Javasciprt API engine.
+Important: You should install Google Earth to experience Google Earth Javascript API engine.
 
 ### The Largest American Airports
 * [djeo engine](http://vvoovv.github.com/airports/djeo-demos/airports/airports.html?djeoEngine=djeo)
