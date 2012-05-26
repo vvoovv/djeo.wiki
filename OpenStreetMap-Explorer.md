@@ -2,7 +2,7 @@ OpenStreetMap Explorer is a demo application featuring djeo's OpenStreetMap file
 
 By default the OpenStreetMap file with the center of Berlin is loaded. Please note that its size is 12 Mb.
 
-You might consider to try a local version of the demo under your local web server. Please see [here](https://github.com/vvoovv/djeo/wiki/Python-Local-Web-Server) how easily setup a local web server if you don't have one. The demo is available for download [here](https://github.com/vvoovv/djeo-demos/downloads). Point your browser to _osm-explorer/djeo-demo/osm-explorer/osm-explorer.html_. All options described below are also applicable to the local version.
+You might consider to try a local version of the demo under your local web server. Please see [here](https://github.com/vvoovv/djeo/wiki/Python-Local-Web-Server) how to setup a local web server easily if you don't have one. The demo is available for download [here](https://github.com/vvoovv/djeo-demos/downloads). Point your browser to _osm-explorer/djeo-demo/osm-explorer/osm-explorer.html_. All options described below are also applicable to the local version.
 
 The demo can be viewed under the following links:
 * [djeo engine](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=djeo)
@@ -45,14 +45,19 @@ Use _locale_ option to set a specific locale, e.g.
 
 #### Map Styling
 
-Style for the application is defined in the file [style.js](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/style.js). The file is referenced in the HTML file [osm-explorer.html](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/osm-explorer.html) in a call to the _require_ function. The file is the second one in the array after _"djeo/parser/osm"_. If you want to change map style, we recommend you to start from _style.js_, copy it to a different file and change the reference in the _require_ call accordingly.
+Style for the application is defined in the file [style.js](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/style.js). The file is referenced in the HTML file [osm-explorer.html](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/osm-explorer.html) in a call to the _require_ function. The file is the second one in the array after _"djeo/parser/osm"_. If you want to change map style, we recommend you to start from _style.js_. Copy it to a different file and change the reference in the _require_ call accordingly.
 
 Let's examine the file _style.js_. You can see _return_ javascript expression with an array of style rules. This array is supplied to a Map object during its creation under _style_ attribute. During style calculation interation through the array is performed for each map object starting from the array element with index _0_. Each subsequent style rule can overide and extend the styling attributes from the previous style block. A styling block is considered only if its _filter_ attribute is evaluated to _true_ for a map object under the question. If a styling block doesn't have the _filter_ attribute, it takes part in the style calculation anyway.
 
-The content of the _filter_ attribute is self explaining. It is just a logical expression. Use _$_ symbol to access
-the value of an OpenStreetMap object attribute (e.g. highway, landuse).
+The content of the _filter_ attribute is self explaining. It is just a logical expression. Use _$_ symbol to access the value of an OpenStreetMap object attribute (e.g. _$highway_, _$landuse_).
 
-The meaning of styling attributes (_filter_, _stroke_, _strokeWidth_, etc) is also self explaning. Attribute _size_ defines width and height of an image. In our example all images will have the size 24x24 pixels since the _size_ attribute is defined in the first style rule and is not overriden in the subsequent style rules.
+The meaning of styling attributes (_filter_, _stroke_, _strokeWidth_, etc) is also self explaning. The attribute _size_ defines width and height of an image. In our example all images will have the size 24x24 pixels since the _size_ attribute is defined in the first style rule and is not overriden in the subsequent style rules.
+
+A style rule may contain a _tooltip_ function. The function takes a feature javascript object as input parameter and returns the tooltip content as HTML string. Use feature's _get_ function to access the value of an OpenStreetMap object attribute inside the _tooltip_ function (e.g. _feature.get("name")_).
+
+A style rule may also contain _guiIcon_ attribute. If set, it specifies an icon used in the checkbox tree to represent a map feature.
+
+Finally, each style rule should have an _id_ attribute. The _id_ is used to build the checkbox tree. 
 
 
 ### Licenses
