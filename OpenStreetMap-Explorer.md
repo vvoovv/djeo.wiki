@@ -45,7 +45,7 @@ Use _locale_ option to set a specific locale, e.g.
 
 #### Map Styling
 
-Style for the application is defined in the file [style.js](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/style.js). The file is referenced in the HTML file [osm-explorer.html](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/osm-explorer.html) in a call to the _require_ function. The file is the second one in the array after _"djeo/parser/osm"_. If you want to change map style, we recommend you to start from _style.js_. Copy it to a different file and change the reference in the _require_ call accordingly.
+Style for the application is defined in the file [style.js](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/style.js). The file is referenced in the HTML file [osm-explorer.html](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/osm-explorer.html) in the call to the _require_ function. The file is the second one in the array after _"djeo/parser/osm"_. If you want to change map style, we recommend you to start from _style.js_. Copy it to a different file and change the reference in the _require_ call accordingly.
 
 Let's examine the file _style.js_. You can see _return_ javascript expression with an array of style rules. This array is supplied to a Map object during its creation under _style_ attribute. During style calculation interation through the array is performed for each map object starting from the array element with index _0_. Each subsequent style rule can overide and extend the styling attributes from the previous style block. A styling block is considered only if its _filter_ attribute is evaluated to _true_ for a map object under the question. If a styling block doesn't have the _filter_ attribute, it takes part in the style calculation anyway.
 
@@ -57,8 +57,15 @@ A style rule may contain a _tooltip_ function. The function takes a feature java
 
 A style rule may also contain _guiIcon_ attribute. If set, it specifies an icon used in the checkbox tree to represent a map feature.
 
-Finally, each style rule should have an _id_ attribute. The _id_ is used to build the checkbox tree. 
+Finally, each style rule should have an _id_ attribute. It is used to build the checkbox tree. 
 
+#### The Content of the Checkbox Tree
+
+The content of the checkbox tree is specified in a special javascript array. Its default version is located in the file [djeo/parser/osm/_defaultFeatureTree.js](https://github.com/vvoovv/djeo/blob/master/parser/osm/_defaultFeatureTree.js). If you want to supply your own tree definition, add the attribute _featureTree_ on the following line of the file [osm-explorer.html](https://github.com/vvoovv/djeo-demos/blob/master/osm-explorer/osm-explorer.html):
+
+	features: osm.parseFromUrl(hrefParams.data ? hrefParams.data : "data/berlin.osm", {featureTree: youTreeDefinition, style: style}),
+
+Let's examine the default checkbox tree definition array. Each javascript object in the array defines a specific folder of the tree. Use the attribute _features_ to start a new branch of folders. The attribute _name_ sets the default label for a folder. The default label is used when a name for the desired locale is not available. To provide the name for a specific locale, use attributes like in the following examples: _"name:ru"_, _"name:de"_. Finally, please pay your attention to the attribute _sid_ which stand for "style id". It refers to the _filter_ in the style rule with _id_ equal to the _sid_ (see above). If the filter is evaluated to true for a map object under the question, that map object will go the folder with _sid_ equal to the _id_ of the style rule. If a folder definition does not contain the _sid_ attribute, it will not contain any map object. It may contain only subfolders. If a folder definition does contain the _sid_ attribute, there must the corresponding style rule with a _filter_ and with _id_ equal to the _sid_.
 
 ### Licenses
 * Javascript code: The "New" BSD License or The Academic Free License, v. 2.1
