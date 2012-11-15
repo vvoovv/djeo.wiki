@@ -5,7 +5,7 @@ By default the OpenStreetMap file with the center of Berlin is loaded. Please no
 You might consider to try a local version of the demo under your local web server. Please see [here](https://github.com/vvoovv/djeo/wiki/Python-Local-Web-Server) how to setup a local web server easily if you don't have one. The demo is available for download [here](https://github.com/vvoovv/djeo-demos/downloads). Point your browser to _osm-explorer/djeo-demo/osm-explorer/osm-explorer.html_. All options described below are also applicable to the local version.
 
 The demo can be viewed under the following links:
-* [djeo engine](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=djeo)
+* [Leaflet](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=leaflet)
 * [Google Maps API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=gmaps)
 * [Google Earth Javascript API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ge)
 * [Yandex Maps API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ymaps)
@@ -21,7 +21,7 @@ if you specify two or more options
 
 #### djeoEngine
 The _djeoEngine_ option sets an engine for the djeo library. Possible values are
-* `djeoEngine=djeo` (native engine)
+* `djeoEngine=leaflet` (Leaflet)
 * `djeoEngine=gmaps` (Google Maps API)
 * `djeoEngine=ge` (Google Earth API)
 * `djeoEngine=ymaps` (Yandex Maps API)
