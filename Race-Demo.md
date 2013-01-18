@@ -1,4 +1,4 @@
-# Mercedes 1904 Race Demo: Vehicle Tracking Simulation
+### Mercedes 1904 Race Demo: Vehicle Tracking Simulation
 
 <img src="http://djeo.github.com/pics/race-ge.jpg" alt="Google Earth Javascript API engine">
 <img src="http://djeo.github.com/pics/race-leaflet.jpg" alt="Leaflet Library engine">
