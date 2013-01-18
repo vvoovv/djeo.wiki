@@ -1,5 +1,5 @@
 <img src="http://djeo.github.com/pics/osm-gmaps.jpg" alt="Google Maps API engine">
-<img src="http://djeo.github.com/pics/osm-ge.jpg" alt="Google Earth API engine">
+<img src="http://djeo.github.com/pics/osm-leaflet.jpg" alt="Leaflet Library engine">
 
 OpenStreetMap Explorer is a demo application featuring OpenStreetMap file parser of the [djeo](http://djeo.org) library and [CheckBox Tree](https://github.com/pjekel/cbtree) to represent map features hierarchically. Double click on any tree element zooms a map on the corresponding map feature.
 
