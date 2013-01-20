@@ -11,7 +11,9 @@ The demo can be viewed under the following links:
 * [Leaflet](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=leaflet)
 * [Google Maps API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=gmaps)
 * [Google Earth Javascript API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ge)
+* [ArcGIS API for JavaScript](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=esri)
 * [Yandex Maps API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ymaps)
+* [djeo native engine](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=djeo)
 
 ### URL Options
 Place url options after the _?_ symbol at the end of the URL like:
