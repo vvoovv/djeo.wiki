@@ -5,7 +5,7 @@ OpenStreetMap Explorer is a demo application featuring OpenStreetMap file parser
 
 By default the OpenStreetMap file with the center of Berlin is loaded. Please note that its size is 12 Mb.
 
-You might consider to try a local version of the demo under your local web server. Please see [here](https://github.com/vvoovv/djeo/wiki/Python-Local-Web-Server) how to setup a local web server easily if you don't have one. The demo is available for download [here](https://github.com/vvoovv/djeo-demos/downloads). Point your browser to _osm-explorer/djeo-demo/osm-explorer/osm-explorer.html_. All options described below are also applicable to the local version.
+You might consider to try a local version of the demo under your local web server. Please see [here](https://github.com/vvoovv/djeo/wiki/Python-Local-Web-Server) how to setup a local web server easily if you don't have one. The demo is available for download [here](https://www.dropbox.com/sh/3lktgbdryzcksn3/o3WVldu0rx). Point your browser to _osm-explorer/djeo-demo/osm-explorer/osm-explorer.html_. All options described below are also applicable to the local version.
 
 The demo can be viewed under the following links:
 * [Leaflet](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=leaflet)
