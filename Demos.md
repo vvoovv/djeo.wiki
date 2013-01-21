@@ -1,16 +1,18 @@
 Important: You should install Google Earth to experience Google Earth Javascript API engine.
 
+### Colorbrewer: Population density of the Russian Regions
+* [djeo native engine](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=djeo)
+* [Google Maps API](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=gmaps)
+* [Google Earth Javascript API](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=ge)
+* [ArcGIS API for JavaScript](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=esri)
+* [Yandex Maps API](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=ymaps)
+* [Leaflet](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=leaflet)
+
 ### The Largest American Airports
 * [djeo engine](http://vvoovv.github.com/airports/djeo-demos/airports/airports.html?djeoEngine=djeo)
 * [Google Maps API](http://vvoovv.github.com/airports/djeo-demos/airports/airports.html?djeoEngine=gmaps)
 * [Google Earth Javascript API](http://vvoovv.github.com/airports/djeo-demos/airports/airports.html?djeoEngine=ge)
 * [Yandex Maps API](http://vvoovv.github.com/airports/djeo-demos/airports/airports.html?djeoEngine=ymaps)
-
-### Colorbrewer: Population density of the Russian Regions
-* [djeo engine](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=djeo)
-* [Google Maps API](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=gmaps)
-* [Google Earth Javascript API](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=ge)
-* [Yandex Maps API](http://vvoovv.github.com/colorbrewer/djeo-demos/colorbrewer/colorbrewer.html?djeoEngine=ymaps)
 
 ### OpenStreetMap Explorer: explore the content of an OpenStreetMap file with a CheckBox Tree
 By default the OpenStreetMap file with the center of Berlin is loaded. Please note that its size is 12 Mb. You might consider to try a local version of the demo. See the [description](https://github.com/vvoovv/djeo/wiki/OpenStreetMap-Explorer)
