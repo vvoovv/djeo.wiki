@@ -13,6 +13,17 @@ To develop applications with the djeo library with all supported engines you are
 * [`djeo-ymaps`](https://github.com/vvoovv/djeo-ymaps) (optional, Yandex Maps API)
 * [`dojox`](https://github.com/dojo/dojox/tree/1.7.3) (optional, used by ArcGIS API for JavaScript engine; only dojox/gfx module is needed)
 * [`xstyle`](https://github.com/kriszyp/xstyle/tree/v0.0.5) (optional, used by Leaflet engine)
+* [`tiles`](https://github.com/vvoovv/tiles) (optional, used by djeo native engine)
 * [`util`](https://github.com/dojo/util/tree/1.7.3) (used to create builds)
 
 Arrange all items as siblings, resulting in a directory structure as in the bullet list above.
+
+To try demo applications you will need additionally the following repos:
+* [`djeo-demos`](https://github.com/vvoovv/djeo-demos)
+* [`dgrid`](https://github.com/SitePen/dgrid/tree/v0.3.4)
+* [`put-selector`](https://github.com/kriszyp/put-selector/tree/v0.3.2)
+* [`xstyle`](https://github.com/kriszyp/xstyle/tree/v0.0.5)
+* [`cbtree`](https://github.com/pjekel/cbtree/tree/v0.9.1)
+* [`djeo-ui`](https://github.com/vvoovv/djeo-ui)
+* [`djeo-jenks`](https://github.com/vvoovv/djeo-jenks)
+* [`djeo-colorbrewer`](https://github.com/vvoovv/djeo-colorbrewer)
