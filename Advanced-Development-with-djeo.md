@@ -27,3 +27,7 @@ To try demo applications you will need additionally the following repos:
 * [`djeo-ui`](https://github.com/vvoovv/djeo-ui)
 * [`djeo-jenks`](https://github.com/vvoovv/djeo-jenks)
 * [`djeo-colorbrewer`](https://github.com/vvoovv/djeo-colorbrewer)
+
+## Creating a customized build
+You are advised to study the ["Creating Builds"](http://dojotoolkit.org/documentation/tutorials/1.8/build/) tutorial about Dojo's build system.
+Edit the djeo build profile _djeo/djeo.profile.js_ and djeo config _djeo/config.js_ in accordance with your needs and create your customized build.
