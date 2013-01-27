@@ -30,4 +30,4 @@ To try demo applications you will need additionally the following repos:
 
 ## Creating a customized build
 You are advised to study the ["Creating Builds"](http://dojotoolkit.org/documentation/tutorials/1.8/build/) tutorial about Dojo's build system.
-Edit the djeo build profile _djeo/djeo.profile.js_ and djeo config _djeo/config.js_ in accordance with your needs and create your customized build.
+Edit the djeo build profile [djeo/djeo.profile.js](https://github.com/vvoovv/djeo/blob/master/djeo.profile.js) and djeo config [jeo/config.js](https://github.com/vvoovv/djeo/blob/master/config.js) in accordance with your needs and create your customized build.
