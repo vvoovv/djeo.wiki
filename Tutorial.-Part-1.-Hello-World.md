@@ -13,31 +13,24 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 	
 	<link rel="stylesheet" href="../dijit/themes/claro/claro.css"/>
 	
-	<!-- uncomment it if you plan to use Google Maps
-	<script src="http://maps.googleapis.com/maps/api/js?sensor=false"></script>
-	-->
-	<!-- uncomment it if you plan to use Google Earth browser plugin and copy your own key; apply for a key at http://code.google.com/apis/maps/signup.html
-	<script src="https://www.google.com/jsapi?key=ABQIAAAA-DMAtggvLwlIYlUJiASaAxRQnCpeV9jusWIeBw0POFqU6SItGxRWZhddpS8pIkVUd2fDQhzwPUWmMA"></script>
-	-->
-	<!-- uncomment it if you plan to use Yandex Maps and copy your own key; apply for a key at http://api.yandex.ru/maps/form.xml
-	<script src="http://api-maps.yandex.ru/1.1/index.xml?key=AMOPgE4BAAAA9Y-BUwMAonjZ5NBRJDj54c-cDVPzQcYlLNAAAAAAAAAAAACPSuKS9WyCiMuXm9An1ZKCx5Pk-A=="></script>
-	-->
-	
 	<!--
-	Supported mapping engines (replace the value for djeoEngine parameter)
-	djeo native mapping engine - djeoEngine:'djeo'
-	Google Maps API - djeoEngine:'gmaps'
-	Google Earth API - djeoEngine:'ge'
-	Yandex Maps API - djeoEngine:'ymaps'
+	Supported mapping engines (replace the value for the djeoEngine parameter):
+	
+	Leaflet - djeoEngine: 'leaflet'
+	
+	Google Maps API - djeoEngine: 'gmaps'
+	
+	Google Earth API - djeoEngine: 'ge'
+	
+	ArcGIS API for JavaScript - djeoEngine: 'esri'
+	
+	Yandex Maps API - djeoEngine: 'ymaps'
 	-->
-	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'djeo', paths:{djeo:'../djeo'}"></script>
+	<script src="../dojo/dojo.js" data-dojo-config="
+		djeoEngine: 'leaflet'
+	"></script>
 	
-	<script>	
-	dojo.require("djeo.Map");
-	dojo.require("djeo.control.Navigation");
-	dojo.require("djeo.control.Highlight");
-	dojo.require("djeo.control.Tooltip");
-	
+	<script>
 	var features = [
 		{
 			name: "Bermuda triangle",
@@ -70,14 +63,23 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 		}
 	];
 	
-	dojo.ready(function(){
-		var map = new djeo.Map("map", {
-			features: features
+	require([
+		"djeo/Map",
+		"djeo/control/Navigation",
+		"djeo/control/Highlight",
+		"djeo/control/Tooltip",
+		"dojo/domReady!"
+	],
+	function(Map, Navigation, Highlight, Tooltip){
+		var map = new Map("map", {
+			features: features,
+			layers: "roadmap"
+			//layers: "webtiles:http://[a,b,c].tile.cloudmade.com/8ee2a50541944fb9bcedded5165f09d9/1/256"
 		});
 		map.ready(function(){
-			new djeo.control.Navigation(map);
-			new djeo.control.Highlight(map);
-			new djeo.control.Tooltip(map);
+			new Navigation(map);
+			new Highlight(map);
+			new Tooltip(map);
 		});
 	});
 	</script>
