@@ -1,11 +1,11 @@
 ### Install ###
-* Download dojo 1.7 from http://download.dojotoolkit.org/ and unpack it
-* Download the latest version of djeo from https://github.com/vvoovv/djeo/tarball/master and unpack it to the same directory where dojo, dijit, dojox reside. Rename the top level directory vvoovv-djeo-xxxxxxx to djeo. At the end you should get 4 directories at the same level: dojo, dijit, dojox, djeo.
+Please follow the installation instructions [here](https://github.com/vvoovv/djeo#installation).
+All tutorial samples are located in the _djeo-tutorial_ directory. Alternatively they can be found in the [djeo-tutorial](https://github.com/vvoovv/djeo-tutorial) repo.
 
 ### Hello world ###
 Let's start from a simple code sample to explain the basic djeo concepts.
 
-Place a file with the code sample in a directory next to dojo, dijit, dojox, djeo directories. Let's give the name "djeo-tutorial" to that directory. Let's give the name helloworld.html to the file.
+The sample code is located in the file [helloworld.html](https://github.com/vvoovv/djeo-tutorial/blob/master/helloworld.html).
 	
 	<html>
 	<head>
@@ -93,7 +93,7 @@ Place a file with the code sample in a directory next to dojo, dijit, dojox, dje
 	</body>
 	</html>
 
-We assume that you placed the directories dojo, dijit, dojox, djeo and djeo-tutorial somewhere inside your test webserver file tree. Now open our file helloworld.html in a web browser. You should see something like this:
+Open our file _helloworld.html_ in a web browser. You should see something like this:
 
 ![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_djeo.png)
 
