@@ -95,7 +95,7 @@ The sample code is located in the file [helloworld.html](https://github.com/vvoo
 
 Open our file _helloworld.html_ in a web browser. You should see something like this:
 
-![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_djeo.png)
+![Hellow World tutorial with djeo native engine](http://djeo.github.com/djeo-tutorial/images/helloworld_leaflet.png)
 
 Try to drag the map, zoom in and zoom out with the mouse wheel. Hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see highlighting effect and a tooltip.
 
@@ -107,7 +107,7 @@ And change the value of djeoEngine parameter to 'gmaps' in the line
 	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'gmaps', paths:{djeo:'../djeo'}"></script>
 Now reload the file helloworld.html in the browser and see something similar to the screenshot:
 
-![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_gmaps.png)
+![Hellow World tutorial with djeo native engine](http://djeo.github.com/djeo-tutorial/images/helloworld_gmaps.png)
 
 Again, test map navigation with dragging and zooming, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the djeo native engine. However the tooltip does not appear when you hover the mouse over the map features. Google Maps API does not support tooltip "natively". That is why you do not see the tooltip.
 
@@ -119,7 +119,7 @@ And change the value of djeoEngine parameter to 'ge' in the line
 	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'ge', paths:{djeo:'../djeo'}"></script>
 If you run your test webserver under localhost, you do not need to apply for a key. Otherwise (also for your production server) you should obtain a key at http://code.google.com/apis/maps/signup.html and replace the key after _https://www.google.com/jsapi?key=_. Yes, you do not need a key for Google Maps API, but you do need a key for Google Earth Javascript API. Reload the file helloworld.html in the browser and see Earth with our map features like in the screenshot:
 
-![Hellow World tutorial with djeo native engine](http://vvoovv.github.com/djeo-tutorial/images/helloworld_ge.png)
+![Hellow World tutorial with djeo native engine](http://djeo.github.com/djeo-tutorial/images/helloworld_ge.jpg)
 
 Test that navigation and highlighting effect works the same way as for the native djeo engine and Google Maps API.
 
