@@ -104,20 +104,16 @@ Out "Hello World!" application employs Leaflet library under the hood. A particu
 	<script src="../dojo/dojo.js" data-dojo-config="
 		djeoEngine: 'leaflet'
 	"></script>
+It is the right moment now to demonstrate the key feature of djeo library - the same application code works for different mapping engines. Let's try Google Maps API. Simply set
 
-It is the right moment now to demonstrate the key feature of djeo library - the same application code works for different mapping engines. Let's try Google Maps API. Simply set _djeoEngine: 'gmaps'_ to utilize Google Maps API and reload the file helloworld.html in the browser. You should see something similar to the screenshot:
+		djeoEngine: 'gmaps'
+to utilize Google Maps API and reload the file _helloworld.html_ in the browser. You should see something similar to the screenshot:
 
 ![Hellow World tutorial with djeo native engine](http://djeo.github.com/djeo-tutorial/images/helloworld_gmaps.png)
 
 Again, test map navigation with dragging and zooming, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the djeo native engine.
 
-Now let's see how our "Hello World" application works under Google Earth Javascript Earth API. You need to install Google Earth desktop program to enjoy Google Earth in your browser. Uncomment the line
-
-	<script src="https://www.google.com/jsapi?key=ABQIAAAA-DMAtggvLwlIYlUJiASaAxRQnCpeV9jusWIeBw0POFqU6SItGxRWZhddpS8pIkVUd2fDQhzwPUWmMA"></script>
-And change the value of djeoEngine parameter to 'ge' in the line
-
-	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'ge', paths:{djeo:'../djeo'}"></script>
-If you run your test webserver under localhost, you do not need to apply for a key. Otherwise (also for your production server) you should obtain a key at http://code.google.com/apis/maps/signup.html and replace the key after _https://www.google.com/jsapi?key=_. Yes, you do not need a key for Google Maps API, but you do need a key for Google Earth Javascript API. Reload the file helloworld.html in the browser and see Earth with our map features like in the screenshot:
+Now let's see how our "Hello World" application works under Google Earth Javascript Earth API. You need to install Google Earth desktop program to enjoy Google Earth in your browser. Reload the file _helloworld.html_ in the browser and see Earth with our map features like in the screenshot:
 
 ![Hellow World tutorial with djeo native engine](http://djeo.github.com/djeo-tutorial/images/helloworld_ge.jpg)
 
