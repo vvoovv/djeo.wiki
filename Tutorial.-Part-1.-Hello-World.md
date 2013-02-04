@@ -99,17 +99,17 @@ Open our file _helloworld.html_ in a web browser. You should see something like 
 
 Try to drag the map, zoom in and zoom out with the mouse wheel. Hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see highlighting effect and a tooltip.
 
-You probably expected to see a road map or satellite imagery under those map objects. Bitmap tiles for dejo native engine are under development right now. However bitmap tiles are naturally supported by Google Maps API. It is also the right moment to demonstrate the key feature of djeo library - the same application code works for different mapping engines. Let's start from Google Maps API. Uncomment the line
+Out "Hello World!" application employs Leaflet library under the hood. A particular geographical API to be employed is specified in the lines
 
-	<script src="http://maps.googleapis.com/maps/api/js?sensor=false"></script>
-And change the value of djeoEngine parameter to 'gmaps' in the line
+	<script src="../dojo/dojo.js" data-dojo-config="
+		djeoEngine: 'leaflet'
+	"></script>
 
-	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'gmaps', paths:{djeo:'../djeo'}"></script>
-Now reload the file helloworld.html in the browser and see something similar to the screenshot:
+It is the right moment now to demonstrate the key feature of djeo library - the same application code works for different mapping engines. Let's try Google Maps API. Simply set _djeoEngine: 'gmaps'_ to utilize Google Maps API and reload the file helloworld.html in the browser. You should see something similar to the screenshot:
 
 ![Hellow World tutorial with djeo native engine](http://djeo.github.com/djeo-tutorial/images/helloworld_gmaps.png)
 
-Again, test map navigation with dragging and zooming, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the djeo native engine. However the tooltip does not appear when you hover the mouse over the map features. Google Maps API does not support tooltip "natively". That is why you do not see the tooltip.
+Again, test map navigation with dragging and zooming, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the djeo native engine.
 
 Now let's see how our "Hello World" application works under Google Earth Javascript Earth API. You need to install Google Earth desktop program to enjoy Google Earth in your browser. Uncomment the line
 
