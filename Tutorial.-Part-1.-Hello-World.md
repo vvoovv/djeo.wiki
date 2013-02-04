@@ -111,17 +111,20 @@ to utilize Google Maps API and reload the file _helloworld.html_ in the browser.
 
 ![Hellow World tutorial with djeo native engine](http://djeo.github.com/djeo-tutorial/images/helloworld_gmaps.png)
 
-Again, test map navigation with dragging and zooming, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the djeo native engine.
+Again, test map navigation with dragging and zooming, hover the mouse over Bermuda triangle, Paris-London railway and the image with a boat. You should see the same kind of highlighting effect you have just experienced with the Leaflet engine.
 
-Now let's see how our "Hello World" application works under Google Earth Javascript Earth API. You need to install Google Earth desktop program to enjoy Google Earth in your browser. Reload the file _helloworld.html_ in the browser and see Earth with our map features like in the screenshot:
+Now let's see how our "Hello World" application works under Google Earth Javascript Earth API. You need to install Google Earth desktop program to enjoy Google Earth in your browser. Simply set
+
+		djeoEngine: 'gmaps'
+and reload the file _helloworld.html_ in the browser and see Earth with our map features like in the screenshot:
 
 ![Hellow World tutorial with djeo native engine](http://djeo.github.com/djeo-tutorial/images/helloworld_ge.jpg)
 
-Test that navigation and highlighting effect works the same way as for the native djeo engine and Google Maps API.
+Test that navigation, highlighting effect and tooltip work the same way as for the Leaflet and Google Maps API engines.
 
-If you can read Russian try that you get similar result with Yandex Maps API (_djeoEngine:'ymaps'_).
+You can try the other supported mapping engines. Just set _djeoEngine_ to _'esri'_ (ArcGIS API for JavaScript) or _'ymaps'_ (Yandex Maps API).
 
-We have just seen that the same application code runs under both djeo native engine and Google Maps API, Google Earth API, Yandex Maps API. Now is the time to study our application code itself. It is worth mentioning that djeo library is based on [Dojo Toolkit](http://dojotoolkit.org/). So you will often encounter the words _dojo_ and _dijit_ in function calls or file names. Dijit means "dojo widget"; it refers to GUI part of the  So you will often encounter the words _dojo_ and _dijit_ in function calls or file names. Dijit means "dojo widget"; it refers to GUI part of the [Dojo Toolkit](http://dojotoolkit.org/).
+We have just seen that the same application code runs under Leaflet, Google Maps API, Google Earth API, ArcGIS API for JavaScript and Yandex Maps API. Now is the time to study our application code itself. It is worth mentioning that djeo library is based on [Dojo Toolkit](http://dojotoolkit.org/). So you will often encounter the words _dojo_ and _dijit_ in function calls or file names. Dijit means "dojo widget"; it refers to GUI part of the  So you will often encounter the words _dojo_ and _dijit_ in function calls or file names. Dijit means "dojo widget"; it refers to GUI part of the [Dojo Toolkit](http://dojotoolkit.org/).
 
 In the line
 
