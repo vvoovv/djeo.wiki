@@ -167,10 +167,12 @@ Unlike other geographical javascript libraries, djeo uses JSON objects to define
 To define a polygon it is enough to specify _type: "Polygon"_ and to set its coordinates via _coords_ attribute. Here we would like to emphasize a couple of important points. First, the format for polygon coordinates is
 
 	[external_ring, optional_internal_ring, optional_internal_ring, ...],
-where each ring is defined as an array of coordinates:
+where each ring is defined as an array of point coordinates:
 
 	[[lon1, lat1], [lon2, lat2], ...]
-Note that the horizontal coordinate (longitude) precedes  the vertical coordinate (latitude).
+Note that the horizontal coordinate (longitude) precedes  the vertical coordinate (latitude). The first and the last points in a ring must be the same.
+
+We specify the _name_ and _style_ attributes for each map feature. The value of the _name_ attribute is used as tooltip content. Style is set inline in our application. It is often desirable to separate feature and style definitions. That separation is considered in the next tutorial. We set the color of the triangle (_fill_), opacity of the triangle (_fillOpacity_), the color of the triangle border (_stroke_) and its width in pixel (_strokeWidth_).
  
  If your application code gets large it makes sense to split the code into a number of files (or modules). Each module is responsible for some functionality and can be reused in other applications. The function _dojo.require_ enables you to request a specific module that is actually needed in your application. If do not request the module via _dojo.require_ call its code is not loaded. This is important to remember when you develop applications with djeo library. You always have to request _djeo.Map_ module via the call:
 
