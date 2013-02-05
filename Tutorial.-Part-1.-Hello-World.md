@@ -129,14 +129,16 @@ We have just seen that the same application code runs under Leaflet, Google Maps
 In the line
 
 	<link rel="stylesheet" href="../dijit/themes/claro/claro.css"/>
-we load css styles used by the tooltip appeared with djeo native engine and other dojo GUI components. Dijit contains a number of css themes that define consistent "look and feel" for different GUI components. _claro_ is the name of the most popular dijit theme.
+we load css styles used by the tooltip and other dojo GUI components. Dijit contains a number of css themes that define consistent "look and feel" for different GUI components. _claro_ is the name of the most popular dijit theme. If you don't use the djeo tooltip, you may omit that line.
 
-Next, we load javascript for external mapping APIs. Uncomment those _<script>_ tags if you plan to build your application atop the related mapping API.
+Now let's pay more attention to the lines
 
-Now consider the line
+	<script src="../dojo/dojo.js" data-dojo-config="
+		djeoEngine: 'leaflet'
+	"></script>
+In the case of the built version of djeo, the file _dojo/dojo.js_ contains basic functionality needed for a typical djeo application. If the path to your application is changed, you need to update the path to _dojo/dojo.js_ accordingly. Here you may pose a question: why is the file called _dojo/dojo.js_ instead of something like _djeo/djeo.js_. This was done to make the life a bit easier if you become one day an advanced djeo developer. Read a special [article](https://github.com/vvoovv/djeo/wiki/Advanced-Development-with-djeo) about advanced development with djeo.
 
-	<script src="../dojo/dojo.js" data-dojo-config="djeoEngine:'djeo', paths:{djeo:'../djeo'}"></script>
-We load the file _../dojo/dojo.js_ that comprises [Dojo Toolkit](http://dojotoolkit.org/) basic javascript code. If the path to your application is changed, you need to update the path to _dojo/dojo.js_ accordingly. Then we specify which mapping engine we are going to use in the application by setting the value for _djeoEngine_ attribute. At the moment the possible values for it are: _'djeo'_ for djeo native engine, _'gmaps'_ for Google Maps API, _'ge'_ for Google Earth Javascript API, _'ymaps'_ for Yandex Maps API. Finally, in the _paths_ we define where _djeo_ directory is located with respect to the _dojo/dojo.js_ file. You do not need to change this parameter.
+Then we specify which mapping engine we are going to use in the application by setting the value for _djeoEngine_ attribute. At the moment the possible values for it are: _'leaflet'_ for the Leaflet library, _'gmaps'_ for Google Maps API, _'ge'_ for Google Earth Javascript API, _'esri'_ for ArcGIS API for JavaScript, _'ymaps'_ for Yandex Maps API and _'djeo'_ (the default) for djeo native engine.
 
 Now we are ready to dive into our actual application code.
 
