@@ -142,11 +142,36 @@ Then we specify which mapping engine we are going to use in the application by s
 
 Now we are ready to dive into our actual application code.
 
-	dojo.require("djeo.Map");
-	dojo.require("djeo.control.Navigation");
-	dojo.require("djeo.control.Highlight");
-	dojo.require("djeo.control.Tooltip");
+First, we define map features (Bermuda triangle, Paris-London railway and a point object visualized with a boat image) in the javascript array _features_:
 
+	var features = [
+		{
+			name: "Bermuda triangle",
+			type: "Polygon",
+			..........
+		},
+		{
+			name: "Paris-London railway",
+			type: "LineString",
+			..........
+		},
+		{
+			name: "Hello world!",
+			type: "Point",
+			..........
+		}
+	];
+
+Unlike other geographical javascript libraries, djeo uses JSON objects to define map features.
+
+To define a polygon it is enough to specify _type: "Polygon"_ and to set its coordinates via _coords_ attribute. Here we would like to emphasize a couple of important points. First, the format for polygon coordinates is
+
+	[external_ring, optional_internal_ring, optional_internal_ring, ...],
+where each ring is defined as an array of coordinates:
+
+	[[lon1, lat1], [lon2, lat2], ...]
+Note that the horizontal coordinate (longitude) precedes  the vertical coordinate (latitude).
+ 
  If your application code gets large it makes sense to split the code into a number of files (or modules). Each module is responsible for some functionality and can be reused in other applications. The function _dojo.require_ enables you to request a specific module that is actually needed in your application. If do not request the module via _dojo.require_ call its code is not loaded. This is important to remember when you develop applications with djeo library. You always have to request _djeo.Map_ module via the call:
 
 	dojo.require("djeo.Map");
