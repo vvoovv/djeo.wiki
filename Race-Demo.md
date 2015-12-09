@@ -5,12 +5,12 @@
 
 20 Mercedes 1904 cars participate in a infinite race. 3D car models are used for Google Earth Javascript API.
 
-* [Leaflet](http://vvoovv.github.com/race/djeo-demos/race/race.html?djeoEngine=leaflet)
-* [Google Earth Javascript API](http://vvoovv.github.com/race/djeo-demos/race/race.html?djeoEngine=ge)
-* [Google Maps API](http://vvoovv.github.com/race/djeo-demos/race/race.html?djeoEngine=gmaps)
-* [Yandex Maps API](http://vvoovv.github.com/race/djeo-demos/race/race.html?djeoEngine=ymaps)
-* [ArcGIS API for JavaScript](http://vvoovv.github.com/race/djeo-demos/race/race.html?djeoEngine=esri)
-* [djeo native engine](http://vvoovv.github.com/race/djeo-demos/race/race.html?djeoEngine=djeo)
+* [Leaflet](http://djeo.github.com/race/djeo-demos/race/race.html?djeoEngine=leaflet)
+* [Google Earth Javascript API](http://djeo.github.com/race/djeo-demos/race/race.html?djeoEngine=ge)
+* [Google Maps API](http://djeo.github.com/race/djeo-demos/race/race.html?djeoEngine=gmaps)
+* [Yandex Maps API](http://djeo.github.com/race/djeo-demos/race/race.html?djeoEngine=ymaps)
+* [ArcGIS API for JavaScript](http://djeo.github.com/race/djeo-demos/race/race.html?djeoEngine=esri)
+* [djeo native engine](http://djeo.github.com/race/djeo-demos/race/race.html?djeoEngine=djeo)
 
 Leaflet, Google Maps API, Yandex Maps API do not support icon orientation out of the box. It is simulated via pre-generated sprites. Google Maps API and Yandex Maps API can handle a single image with 360 icon orientations. 360 images each for a specific icon orientation are used to simulate icon orientation in Leaflet.
 
