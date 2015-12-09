@@ -8,12 +8,12 @@ By default the OpenStreetMap file with the center of Berlin is loaded. Please no
 You might consider to try a local version of the demo under your local web server. Please see [here](https://github.com/vvoovv/djeo/wiki/Python-Local-Web-Server) how to setup a local web server easily if you don't have one. The demo is available for download [here](https://www.dropbox.com/sh/3lktgbdryzcksn3/o3WVldu0rx). Point your browser to _osm-explorer/djeo-demo/osm-explorer/osm-explorer.html_. All options described below are also applicable to the local version.
 
 The demo can be viewed under the following links:
-* [Leaflet](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=leaflet)
-* [Google Maps API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=gmaps)
-* [Google Earth Javascript API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ge)
-* [ArcGIS API for JavaScript](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=esri)
-* [Yandex Maps API](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ymaps)
-* [djeo native engine](http://vvoovv.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=djeo)
+* [Leaflet](http://djeo.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=leaflet)
+* [Google Maps API](http://djeo.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=gmaps)
+* [Google Earth Javascript API](http://djeo.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ge)
+* [ArcGIS API for JavaScript](http://djeo.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=esri)
+* [Yandex Maps API](http://djeo.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=ymaps)
+* [djeo native engine](http://djeo.github.com/osm-explorer/djeo-demos/osm-explorer/osm-explorer.html?djeoEngine=djeo)
 
 ### URL Options
 Place url options after the _?_ symbol at the end of the URL like:
